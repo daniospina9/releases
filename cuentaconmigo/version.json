@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4.0",
-  "apkUrl": "https://github.com/daniospina9/releases/releases/download/cuentaconmigo-v1.4.0/cuentaconmigo-1.4.0.apk",
-  "notes": "Ahora puedes editar los datos de tus tarjetas de crédito (nombre, cupo, tasa) y editar los gastos con tarjeta desde la lista de movimientos de cada categoría en Reportes."
+  "versionCode": 6,
+  "versionName": "1.5.0",
+  "apkUrl": "https://github.com/daniospina9/releases/releases/download/cuentaconmigo-v1.5.0/cuentaconmigo-1.5.0.apk",
+  "notes": "Nuevo ícono de la app y soporte completo para modo oscuro: las tarjetas y textos ahora se leen correctamente cuando tu teléfono está en tema oscuro."
 }
