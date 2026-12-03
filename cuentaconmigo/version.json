@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6.0",
-  "apkUrl": "https://github.com/daniospina9/releases/releases/download/cuentaconmigo-v1.6.0/cuentaconmigo-1.6.0.apk",
-  "notes": "Ahora puedes elegir la fecha de tus gastos, ingresos, transferencias y compras con tarjeta, y editarla después. Corregimos las fechas de deudas y préstamos que quedaban un día atrás, y ya puedes editar fecha, cuenta y descripción de sus movimientos, también desde las listas de cada cuenta."
+  "versionCode": 8,
+  "versionName": "1.7.0",
+  "apkUrl": "https://github.com/daniospina9/releases/releases/download/cuentaconmigo-v1.7.0/cuentaconmigo-1.7.0.apk",
+  "notes": "El comando de voz vuelve a funcionar y ahora responde mucho más rápido. Además, la app ya no guarda ninguna clave de servicios externos: el procesamiento por voz pasa por un servidor propio más seguro."
 }
