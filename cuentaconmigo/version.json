@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7.0",
-  "apkUrl": "https://github.com/daniospina9/releases/releases/download/cuentaconmigo-v1.7.0/cuentaconmigo-1.7.0.apk",
-  "notes": "El comando de voz vuelve a funcionar y ahora responde mucho más rápido. Además, la app ya no guarda ninguna clave de servicios externos: el procesamiento por voz pasa por un servidor propio más seguro."
+  "versionCode": 9,
+  "versionName": "1.8.0",
+  "apkUrl": "https://github.com/daniospina9/releases/releases/download/cuentaconmigo-v1.8.0/cuentaconmigo-1.8.0.apk",
+  "notes": "Nueva pantalla de bienvenida: la app ahora te recibe con su logo y, una vez al día, con un saludo de presentación."
 }
