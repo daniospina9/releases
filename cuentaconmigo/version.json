@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8.0",
-  "apkUrl": "https://github.com/daniospina9/releases/releases/download/cuentaconmigo-v1.8.0/cuentaconmigo-1.8.0.apk",
-  "notes": "Nueva pantalla de bienvenida: la app ahora te recibe con su logo y, una vez al día, con un saludo de presentación."
+  "versionCode": 10,
+  "versionName": "1.8.1",
+  "apkUrl": "https://github.com/daniospina9/releases/releases/download/cuentaconmigo-v1.8.1/cuentaconmigo-1.8.1.apk",
+  "notes": "La pantalla de bienvenida ahora se muestra en cada apertura de la app. Además, corregimos un cierre inesperado al desplazarse en el detalle de la tarjeta de crédito."
 }
