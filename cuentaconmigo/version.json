@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.8.1",
-  "apkUrl": "https://github.com/daniospina9/releases/releases/download/cuentaconmigo-v1.8.1/cuentaconmigo-1.8.1.apk",
-  "notes": "La pantalla de bienvenida ahora se muestra en cada apertura de la app. Además, corregimos un cierre inesperado al desplazarse en el detalle de la tarjeta de crédito."
+  "versionCode": 11,
+  "versionName": "1.9.0",
+  "apkUrl": "https://github.com/daniospina9/releases/releases/download/cuentaconmigo-v1.9.0/cuentaconmigo-1.9.0.apk",
+  "notes": "Nuevo buscador en los movimientos de tus cuentas. Además, ahora puedes editar y eliminar las cuentas de destino creadas por defecto (si no tienen movimientos)."
 }
